@@ -5,7 +5,7 @@ pkgver=0.1.0
 pkgrel=1
 pkgdesc='Wayland desktop shell for Hyprland, built with Qt 6, C++20 and QML'
 arch=('x86_64')
-url='https://github.com/ryanamtt/Astraeus'
+url='https://github.com/ryanamatt/Astraeus'
 license=('MIT')
 depends=(
     'breeze-icons'
